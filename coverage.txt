@@ -1,0 +1,19 @@
+PHPUnit 9.6.19 by Sebastian Bergmann and contributors.
+
+..........                                                        10 / 10 (100%)
+
+Time: 00:00.891, Memory: 32.00 MB
+
+OK (10 tests, 10 assertions)
+
+Generating code coverage report in HTML format ... done [00:00.016]
+
+
+[1;37;40mCode Coverage Report:    [0m
+[1;37;40m  2025-11-17 07:07:52    [0m
+[1;37;40m                         [0m
+[1;37;40m Summary:                [0m
+[30;42m  Classes:        (0/0)  [0m
+[30;42m  Methods:        (0/0)  [0m
+[30;42m  Lines:   96.00% (24/25)[0m
+

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phpunit bootstrap="vendor/autoload.php"
+         colors="true">
+
+    <testsuites>
+        <testsuite name="Auth Tests">
+            <file>tests/AuthTest.php</file>
+        </testsuite>
+    </testsuites>
+
+    <coverage processUncoveredFiles="true">
+        <include>
+            <file>modules/auth.php</file>
+        </include>
+        <report>
+            <html outputDirectory="coverage-html"/>
+        </report>
+    </coverage>
+
+</phpunit>
